@@ -1,7 +1,9 @@
 # Network Packet Sniffer
 
+
 ## Overview
 The Network Packet Sniffer is a Python script that utilizes the `scapy` library to capture and analyze network packets in real-time. It displays information about source and destination IP addresses, protocols (TCP, UDP), and attempts to decode and print payload data for TCP and UDP packets. This tool is designed for educational purposes to learn about network protocols and packet analysis.
+
 
 ## Features
 - Captures and displays network packets.
@@ -9,8 +11,9 @@ The Network Packet Sniffer is a Python script that utilizes the `scapy` library 
 - Provides source and destination IP addresses and protocols for each packet.
 - Minimal setup required to start capturing packets.
 
+
 ## Installation
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/your-username/network-packet-sniffer.git
-   cd network-packet-sniffer
+   git clone https://github.com/RishiRajOruganti/Network-Packet-Analyser.git
+   cd Network-Packet-Analyser
